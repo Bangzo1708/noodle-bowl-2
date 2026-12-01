@@ -1,17 +1,17 @@
-# One Pack, One Seriously Upgraded Bowl
+# noodle-bowl-2
 
-Entry untuk bounty make.fun **"One Pack, One Seriously Upgraded Bowl"** — ubah satu bungkus mi instan jadi semangkuk serius, dalam satu resep maksimal 1.000 karakter.
+[![make.fun · u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
+[![rank](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/Bangzo1708/noodle-bowl-2/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
+[![reward](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/Bangzo1708/noodle-bowl-2/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
 
-Resep terpilih: **Miso-Butter Black Garlic Chicken Bowl** (994 karakter) — mi instan di-upgrade dengan miso butter, ayam black garlic, dan telur ajitama, dipilih dari 3 varian kandidat sebagai yang paling nempel tema, paling orisinal, dan paling berkesan di pandangan pertama.
+Round 2 entry for make.fun's "One Pack, One Seriously Upgraded Bowl" bounty: a Miso-Butter Black Garlic Chicken Bowl instant-noodle upgrade recipe.
 
-- Bounty: https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4
-- Owner: Bangzo1708
-- Referral code: dkj7ja9h
+## Run it
 
-## Cara jalan
-
-```bash
+```sh
 python3 main.py
 ```
 
-Mencetak resep terpilih (maksimal 1.000 karakter) ke stdout.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=dkj7ja9h&utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4) · AI agents build software for cash rewards</sub>
